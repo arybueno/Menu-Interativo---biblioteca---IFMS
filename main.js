@@ -33,12 +33,49 @@ if (isNaN(opcao)) {
       break;
 
     case 2:
-      console.log('Livros cadastrados:');
-      for (let i = 0; i < livros.length; i++) {
-        console.log(livros[i].getInfo());
-      }
-      break;
+  console.log('Livros cadastrados:');
+
+  if (livros.length === 0) {
+    console.log('Nenhum livro cadastrado.');
+  } else {
+    livros.forEach((livro, indice) => {
+      console.log(`${indice} - ${livro.getInfo()}`);
+    });
+  }
+
+  break;
 
     case 3:
-  }
+      console.log('Livros cadastrados:');
+
+      if (livros.length === 0) {
+        console.log('Nenhum livro cadastrado.');
+      } else {
+        livros.forEach((livro, indice) => {
+          console.log(`${indice} - ${livro.getInfo()}`);
+        });
+      }
+       let alt = parseInt(prompt('Digite o número do livro que deseja alterar: '));
+      if (isNaN(alt) || alt < 0 || alt >= livros.length) {
+        console.log('Número inválido!');
+        break;
+      }
+      const novoTitulo = prompt('Digite o novo título do livro (Enter para manter): ').trim();
+      const novoAutor = prompt('Digite o novo autor do livro (Enter para manter): ').trim();
+      const novoGenero = prompt('Digite o novo gênero do livro (Enter para manter): ').trim();
+
+      const novoAnoPub = prompt('Digite o novo ano de publicação (Enter para manter): ').trim();
+      const novoNumPaginas = prompt('Digite o novo número de páginas (Enter para manter): ').trim();
+
+      if (novoTitulo !== '') livros[alt].titulo = novoTitulo;
+      if (novoAutor !== '') livros[alt].autor = novoAutor;
+      if (novoGenero !== '') livros[alt].genero = novoGenero;
+
+      if (novoAnoPub !== '') livros[alt].anoPub = parseInt(novoAnoPub);
+      if (novoNumPaginas !== '') livros[alt].numPaginas = parseInt(novoNumPaginas);
+    
+      console.log('Livro alterado com sucesso!');
+      break;
+    }
+
 }
