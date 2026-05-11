@@ -76,6 +76,20 @@ if (isNaN(opcao)) {
     
       console.log('Livro alterado com sucesso!');
       break;
+
+      case 4:
+       
+        const aux = new Livro();
+
+        console.log('Média de páginas:', aux.mediaNumPaginas(livros));
+
+        const contagem = aux.contarPorGenero(livros);
+
+        for (let genero in contagem) {
+          console.log(`${genero}: ${contagem[genero]}`);
+        }
+
+        break;
     }
 
 }
