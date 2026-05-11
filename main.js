@@ -35,6 +35,10 @@ if (isNaN(opcao)) {
     case 2:
       console.log('Livros cadastrados:');
       for (let i = 0; i < livros.length; i++) {
-        console.log(livro)
+        console.log(livros[i].getInfo());
+      }
+      break;
+
+    case 3:
   }
 }
