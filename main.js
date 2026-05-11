@@ -19,4 +19,22 @@ if (isNaN(opcao)) {
     continue;
   }
 
+  switch (opcao) {
+    case 1:
+      const titulo = prompt('Digite o título do livro: ');
+      const autor = prompt('Digite o autor do livro: ');
+      const genero = prompt('Digite o gênero do livro: ');
+      const anoPub = parseInt(prompt('Digite o ano de publicação do livro: '));
+      const numPaginas = parseInt(prompt('Digite o número de páginas do livro: '));
+      const livro = new Livro(titulo, autor, genero,anoPub,numPaginas
+);
+      livros.push(livro);
+      console.log('Livro cadastrado com sucesso!');
+      break;
+
+    case 2:
+      console.log('Livros cadastrados:');
+      for (let i = 0; i < livros.length; i++) {
+        console.log(livro)
+  }
 }
