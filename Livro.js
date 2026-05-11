@@ -29,7 +29,7 @@ class Livro {
   }
 
   getInfo() {
-    return `"${this.titulo}" — ${this.autor} | ${this.genero} | ${this.anoPub} | ${this.numPaginas} págs.`;
+    return `titulo: "${this.titulo}" — autor: ${this.autor} | gênero: ${this.genero} | ano: ${this.anoPub} | páginas: ${this.numPaginas}`;
   }
 }
 

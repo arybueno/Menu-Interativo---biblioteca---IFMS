@@ -3,7 +3,7 @@ const Livro = require('./Livro');
 
 const livros = [];
 
-let opcao = '';
+let opcao = -1;
 
 while (opcao != 0){
   console.log('1 - Cadastrar livro');
